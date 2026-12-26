@@ -53,11 +53,11 @@ struct StepWidgetProvider: TimelineProvider {
         completion(StepEntry(date: Date(), card: snap.card))
     }
 
-    func getTimeline(in context: Context, completion: @escaping (Timeline<StepEntry>) -> Void) {
+    func getTimeline(in context: Context, completion: @escaping (WidgetKit.Timeline<StepEntry>) -> Void) {
         let snap = LocalStore.shared.readSync()
         let entry = StepEntry(date: Date(), card: snap.card)
         let nextRefresh = Calendar.current.date(byAdding: .minute, value: 30, to: Date()) ?? Date().addingTimeInterval(1800)
-        completion(Timeline(entries: [entry], policy: .after(nextRefresh)))
+        completion(WidgetKit.Timeline(entries: [entry], policy: .after(nextRefresh)))
     }
 }
 

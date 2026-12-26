@@ -1,0 +1,401 @@
+// !$*UTF8*$!
+{
+    archiveVersion = 1;
+    classes = {};
+    objectVersion = 56;
+    objects = {
+
+/* Begin PBXBuildFile section */
+        C4D29A10E1F04A2B0000001E /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4D29A10E1F04A2B00000014 /* AppDelegate.swift */; };
+        C4D29A10E1F04A2B0000001F /* PhoneController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4D29A10E1F04A2B00000015 /* PhoneController.swift */; };
+        C4D29A10E1F04A2B00000020 /* ReminderCenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4D29A10E1F04A2B00000016 /* ReminderCenter.swift */; };
+        C4D29A10E1F04A2B00000021 /* Timeline.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4D29A10E1F04A2B00000017 /* Timeline.swift */; };
+        C4D29A10E1F04A2B00000022 /* LocalStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4D29A10E1F04A2B00000018 /* LocalStore.swift */; };
+        C4D29A10E1F04A2B00000023 /* Resources/index.html in Resources */ = {isa = PBXBuildFile; fileRef = C4D29A10E1F04A2B00000019 /* Resources/index.html */; };
+        C4D29A10E1F04A2B00000024 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = C4D29A10E1F04A2B0000001A /* PrivacyInfo.xcprivacy */; };
+        C4D29A10E1F04A2B00000025 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C4D29A10E1F04A2B0000001B /* Assets.xcassets */; };
+        C4D29A10E1F04A2B00000031 /* XiaobuWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4D29A10E1F04A2B00000030 /* XiaobuWidget.swift */; };
+        C4D29A10E1F04A2B00000032 /* Timeline.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4D29A10E1F04A2B00000017 /* Timeline.swift */; };
+        C4D29A10E1F04A2B00000033 /* LocalStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4D29A10E1F04A2B00000018 /* LocalStore.swift */; };
+        C4D29A10E1F04A2B00000034 /* XiaobuWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = C4D29A10E1F04A2B00000029 /* XiaobuWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+        C4D29A10E1F04A2B00000040 /* PBXContainerItemProxy */ = {
+            isa = PBXContainerItemProxy;
+            containerPortal = C4D29A10E1F04A2B00000001 /* Project object */;
+            proxyType = 1;
+            remoteGlobalIDString = C4D29A10E1F04A2B00000028;
+            remoteInfo = XiaobuWidget;
+        };
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+        C4D29A10E1F04A2B00000042 /* Embed Foundation Extensions */ = {
+            isa = PBXCopyFilesBuildPhase;
+            buildActionMask = 2147483647;
+            dstPath = "";
+            dstSubfolderSpec = 13;
+            files = (
+                C4D29A10E1F04A2B00000034 /* XiaobuWidget.appex in Embed Foundation Extensions */,
+            );
+            name = "Embed Foundation Extensions";
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+        C4D29A10E1F04A2B00000014 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppDelegate.swift"; sourceTree = "<group>"; };
+        C4D29A10E1F04A2B00000015 /* PhoneController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PhoneController.swift"; sourceTree = "<group>"; };
+        C4D29A10E1F04A2B00000016 /* ReminderCenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ReminderCenter.swift"; sourceTree = "<group>"; };
+        C4D29A10E1F04A2B00000017 /* Timeline.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Timeline.swift"; sourceTree = "<group>"; };
+        C4D29A10E1F04A2B00000018 /* LocalStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "LocalStore.swift"; sourceTree = "<group>"; };
+        C4D29A10E1F04A2B00000019 /* Resources/index.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = "Resources/index.html"; sourceTree = "<group>"; };
+        C4D29A10E1F04A2B0000001A /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = "PrivacyInfo.xcprivacy"; sourceTree = "<group>"; };
+        C4D29A10E1F04A2B0000001B /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Assets.xcassets"; sourceTree = "<group>"; };
+        C4D29A10E1F04A2B0000001C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Info.plist"; sourceTree = "<group>"; };
+        C4D29A10E1F04A2B0000001D /* Xiaobu.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "Xiaobu.entitlements"; sourceTree = "<group>"; };
+        C4D29A10E1F04A2B00000030 /* XiaobuWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "XiaobuWidget.swift"; sourceTree = "<group>"; };
+        C4D29A10E1F04A2B00000035 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Info.plist"; sourceTree = "<group>"; };
+        C4D29A10E1F04A2B00000036 /* XiaobuWidget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "XiaobuWidget.entitlements"; sourceTree = "<group>"; };
+        C4D29A10E1F04A2B00000009 /* Xiaobu.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Xiaobu.app; sourceTree = BUILT_PRODUCTS_DIR; };
+        C4D29A10E1F04A2B00000029 /* XiaobuWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = XiaobuWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+        C4D29A10E1F04A2B00000006 /* Frameworks */ = {
+            isa = PBXFrameworksBuildPhase;
+            buildActionMask = 2147483647;
+            files = ();
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+        C4D29A10E1F04A2B00000026 /* Frameworks */ = {
+            isa = PBXFrameworksBuildPhase;
+            buildActionMask = 2147483647;
+            files = ();
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+        C4D29A10E1F04A2B00000002 = {
+            isa = PBXGroup;
+            children = (
+                C4D29A10E1F04A2B00000003,
+                C4D29A10E1F04A2B0000002A,
+                C4D29A10E1F04A2B00000004,
+            );
+            sourceTree = "<group>";
+        };
+        C4D29A10E1F04A2B00000003 /* Xiaobu */ = {
+            isa = PBXGroup;
+            path = Xiaobu;
+            children = (
+                C4D29A10E1F04A2B00000014,
+                C4D29A10E1F04A2B00000015,
+                C4D29A10E1F04A2B00000016,
+                C4D29A10E1F04A2B00000017,
+                C4D29A10E1F04A2B00000018,
+                C4D29A10E1F04A2B00000019,
+                C4D29A10E1F04A2B0000001A,
+                C4D29A10E1F04A2B0000001B,
+                C4D29A10E1F04A2B0000001C,
+                C4D29A10E1F04A2B0000001D,
+            );
+            sourceTree = "<group>";
+        };
+        C4D29A10E1F04A2B0000002A /* XiaobuWidget */ = {
+            isa = PBXGroup;
+            path = XiaobuWidget;
+            children = (
+                C4D29A10E1F04A2B00000030,
+                C4D29A10E1F04A2B00000035,
+                C4D29A10E1F04A2B00000036,
+            );
+            sourceTree = "<group>";
+        };
+        C4D29A10E1F04A2B00000004 /* Products */ = {
+            isa = PBXGroup;
+            children = (
+                C4D29A10E1F04A2B00000009,
+                C4D29A10E1F04A2B00000029,
+            );
+            name = Products;
+            sourceTree = "<group>";
+        };
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+        C4D29A10E1F04A2B00000008 /* Xiaobu */ = {
+            isa = PBXNativeTarget;
+            buildConfigurationList = C4D29A10E1F04A2B0000000B;
+            buildPhases = (
+                C4D29A10E1F04A2B00000005,
+                C4D29A10E1F04A2B00000006,
+                C4D29A10E1F04A2B00000007,
+                C4D29A10E1F04A2B00000042,
+            );
+            buildRules = ();
+            dependencies = (
+                C4D29A10E1F04A2B00000041,
+            );
+            name = Xiaobu;
+            productName = Xiaobu;
+            productReference = C4D29A10E1F04A2B00000009;
+            productType = "com.apple.product-type.application";
+        };
+        C4D29A10E1F04A2B00000028 /* XiaobuWidget */ = {
+            isa = PBXNativeTarget;
+            buildConfigurationList = C4D29A10E1F04A2B0000002B;
+            buildPhases = (
+                C4D29A10E1F04A2B0000002C,
+                C4D29A10E1F04A2B00000026,
+                C4D29A10E1F04A2B00000027,
+            );
+            buildRules = ();
+            dependencies = ();
+            name = XiaobuWidget;
+            productName = XiaobuWidget;
+            productReference = C4D29A10E1F04A2B00000029;
+            productType = "com.apple.product-type.app-extension";
+        };
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+        C4D29A10E1F04A2B00000001 /* Project object */ = {
+            isa = PBXProject;
+            attributes = {
+                BuildIndependentTargetsInParallel = YES;
+                LastSwiftUpdateCheck = 1600;
+                LastUpgradeCheck = 1600;
+                TargetAttributes = {
+                    C4D29A10E1F04A2B00000008 = {CreatedOnToolsVersion = 16.0; ProvisioningStyle = Automatic; };
+                    C4D29A10E1F04A2B00000028 = {CreatedOnToolsVersion = 16.0; ProvisioningStyle = Automatic; };
+                };
+            };
+            buildConfigurationList = C4D29A10E1F04A2B0000000A;
+            compatibilityVersion = "Xcode 14.0";
+            developmentRegion = "zh-Hans";
+            hasScannedForEncodings = 0;
+            knownRegions = ("zh-Hans", en, Base,);
+            mainGroup = C4D29A10E1F04A2B00000002;
+            productRefGroup = C4D29A10E1F04A2B00000004;
+            projectDirPath = "";
+            projectRoot = "";
+            targets = (
+                C4D29A10E1F04A2B00000008,
+                C4D29A10E1F04A2B00000028,
+            );
+        };
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+        C4D29A10E1F04A2B00000007 /* Resources */ = {
+            isa = PBXResourcesBuildPhase;
+            buildActionMask = 2147483647;
+            files = (
+                C4D29A10E1F04A2B00000023,
+                C4D29A10E1F04A2B00000024,
+                C4D29A10E1F04A2B00000025,
+            );
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+        C4D29A10E1F04A2B00000027 /* Resources */ = {
+            isa = PBXResourcesBuildPhase;
+            buildActionMask = 2147483647;
+            files = ();
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+        C4D29A10E1F04A2B00000005 /* Sources */ = {
+            isa = PBXSourcesBuildPhase;
+            buildActionMask = 2147483647;
+            files = (
+                C4D29A10E1F04A2B0000001E,
+                C4D29A10E1F04A2B0000001F,
+                C4D29A10E1F04A2B00000020,
+                C4D29A10E1F04A2B00000021,
+                C4D29A10E1F04A2B00000022,
+            );
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+        C4D29A10E1F04A2B0000002C /* Sources */ = {
+            isa = PBXSourcesBuildPhase;
+            buildActionMask = 2147483647;
+            files = (
+                C4D29A10E1F04A2B00000031,
+                C4D29A10E1F04A2B00000032,
+                C4D29A10E1F04A2B00000033,
+            );
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+        C4D29A10E1F04A2B00000041 /* PBXTargetDependency */ = {
+            isa = PBXTargetDependency;
+            target = C4D29A10E1F04A2B00000028 /* XiaobuWidget */;
+            targetProxy = C4D29A10E1F04A2B00000040 /* PBXContainerItemProxy */;
+        };
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+        C4D29A10E1F04A2B0000000C /* Debug */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                ALWAYS_SEARCH_USER_PATHS = NO;
+                CLANG_ENABLE_MODULES = YES;
+                CLANG_ENABLE_OBJC_ARC = YES;
+                COPY_PHASE_STRIP = NO;
+                DEBUG_INFORMATION_FORMAT = dwarf;
+                ENABLE_STRICT_OBJC_MSGSEND = YES;
+                ENABLE_USER_SCRIPT_SANDBOXING = YES;
+                GCC_C_LANGUAGE_STANDARD = gnu17;
+                IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+                SDKROOT = iphoneos;
+                SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+                ENABLE_TESTABILITY = YES;
+                ONLY_ACTIVE_ARCH = YES;
+                SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+            };
+            name = Debug;
+        };
+        C4D29A10E1F04A2B0000000D /* Release */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                ALWAYS_SEARCH_USER_PATHS = NO;
+                CLANG_ENABLE_MODULES = YES;
+                CLANG_ENABLE_OBJC_ARC = YES;
+                COPY_PHASE_STRIP = NO;
+                DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+                ENABLE_STRICT_OBJC_MSGSEND = YES;
+                ENABLE_USER_SCRIPT_SANDBOXING = YES;
+                GCC_C_LANGUAGE_STANDARD = gnu17;
+                IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+                SDKROOT = iphoneos;
+                SWIFT_OPTIMIZATION_LEVEL = "-O";
+                SWIFT_COMPILATION_MODE = wholemodule;
+                VALIDATE_PRODUCT = YES;
+            };
+            name = Release;
+        };
+        C4D29A10E1F04A2B0000000E /* Debug */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+                CODE_SIGN_ENTITLEMENTS = Xiaobu/Xiaobu.entitlements;
+                CODE_SIGN_STYLE = Automatic;
+                CURRENT_PROJECT_VERSION = 200;
+                GENERATE_INFOPLIST_FILE = NO;
+                INFOPLIST_FILE = Xiaobu/Info.plist;
+                IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+                LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks",);
+                MARKETING_VERSION = 2.0.0;
+                PRODUCT_BUNDLE_IDENTIFIER = app.xiaobu.clear;
+                PRODUCT_NAME = "$(TARGET_NAME)";
+                SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+                SUPPORTS_MACCATALYST = NO;
+                SWIFT_VERSION = 5.0;
+                TARGETED_DEVICE_FAMILY = 1;
+            };
+            name = Debug;
+        };
+        C4D29A10E1F04A2B0000000F /* Release */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+                CODE_SIGN_ENTITLEMENTS = Xiaobu/Xiaobu.entitlements;
+                CODE_SIGN_STYLE = Automatic;
+                CURRENT_PROJECT_VERSION = 200;
+                GENERATE_INFOPLIST_FILE = NO;
+                INFOPLIST_FILE = Xiaobu/Info.plist;
+                IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+                LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks",);
+                MARKETING_VERSION = 2.0.0;
+                PRODUCT_BUNDLE_IDENTIFIER = app.xiaobu.clear;
+                PRODUCT_NAME = "$(TARGET_NAME)";
+                SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+                SUPPORTS_MACCATALYST = NO;
+                SWIFT_VERSION = 5.0;
+                TARGETED_DEVICE_FAMILY = 1;
+            };
+            name = Release;
+        };
+        C4D29A10E1F04A2B0000002E /* Debug */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                CODE_SIGN_ENTITLEMENTS = XiaobuWidget/XiaobuWidget.entitlements;
+                CODE_SIGN_STYLE = Automatic;
+                CURRENT_PROJECT_VERSION = 200;
+                GENERATE_INFOPLIST_FILE = NO;
+                INFOPLIST_FILE = XiaobuWidget/Info.plist;
+                IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+                LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", "@executable_path/../../Frameworks",);
+                MARKETING_VERSION = 2.0.0;
+                PRODUCT_BUNDLE_IDENTIFIER = app.xiaobu.clear.widget;
+                PRODUCT_NAME = "$(TARGET_NAME)";
+                SKIP_INSTALL = YES;
+                SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+                SUPPORTS_MACCATALYST = NO;
+                SWIFT_VERSION = 5.0;
+                TARGETED_DEVICE_FAMILY = 1;
+            };
+            name = Debug;
+        };
+        C4D29A10E1F04A2B0000002F /* Release */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                CODE_SIGN_ENTITLEMENTS = XiaobuWidget/XiaobuWidget.entitlements;
+                CODE_SIGN_STYLE = Automatic;
+                CURRENT_PROJECT_VERSION = 200;
+                GENERATE_INFOPLIST_FILE = NO;
+                INFOPLIST_FILE = XiaobuWidget/Info.plist;
+                IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+                LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", "@executable_path/../../Frameworks",);
+                MARKETING_VERSION = 2.0.0;
+                PRODUCT_BUNDLE_IDENTIFIER = app.xiaobu.clear.widget;
+                PRODUCT_NAME = "$(TARGET_NAME)";
+                SKIP_INSTALL = YES;
+                SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+                SUPPORTS_MACCATALYST = NO;
+                SWIFT_VERSION = 5.0;
+                TARGETED_DEVICE_FAMILY = 1;
+            };
+            name = Release;
+        };
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+        C4D29A10E1F04A2B0000000A = {
+            isa = XCConfigurationList;
+            buildConfigurations = (
+                C4D29A10E1F04A2B0000000C,
+                C4D29A10E1F04A2B0000000D,
+            );
+            defaultConfigurationIsVisible = 0;
+            defaultConfigurationName = Release;
+        };
+        C4D29A10E1F04A2B0000000B = {
+            isa = XCConfigurationList;
+            buildConfigurations = (
+                C4D29A10E1F04A2B0000000E,
+                C4D29A10E1F04A2B0000000F,
+            );
+            defaultConfigurationIsVisible = 0;
+            defaultConfigurationName = Release;
+        };
+        C4D29A10E1F04A2B0000002B = {
+            isa = XCConfigurationList;
+            buildConfigurations = (
+                C4D29A10E1F04A2B0000002E,
+                C4D29A10E1F04A2B0000002F,
+            );
+            defaultConfigurationIsVisible = 0;
+            defaultConfigurationName = Release;
+        };
+/* End XCConfigurationList section */
+    };
+    rootObject = C4D29A10E1F04A2B00000001 /* Project object */;
+}

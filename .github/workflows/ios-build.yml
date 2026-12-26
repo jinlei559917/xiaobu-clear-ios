@@ -1,0 +1,75 @@
+name: Build Xiaobu Clear iOS
+
+on:
+  workflow_dispatch:
+    inputs:
+      runner:
+        description: "macOS runner label (macos-15 or macos-latest)"
+        required: false
+        default: "macos-15"
+  push:
+    branches: [ main ]
+
+permissions:
+  contents: read
+
+jobs:
+  build-ios:
+    name: Test & Build iOS Dual-Target (.app + Unsigned .ipa)
+    runs-on: ${{ inputs.runner || 'macos-15' }}
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Inspect Xcode & Swift toolchain
+        run: |
+          xcodebuild -version
+          swift --version
+
+      - name: Lint plists, entitlements & Xcode project + Run Swift unit tests
+        run: |
+          chmod +x verify.command
+          plutil -lint Xiaobu/Info.plist Xiaobu/PrivacyInfo.xcprivacy Xiaobu/Xiaobu.entitlements XiaobuWidget/Info.plist XiaobuWidget/XiaobuWidget.entitlements Xiaobu.xcodeproj/project.pbxproj
+          mkdir -p build/tests
+          xcrun --sdk macosx swiftc -parse-as-library -swift-version 5 Xiaobu/Timeline.swift Xiaobu/LocalStore.swift Tests/TimelineCheck.swift -o build/tests/timeline
+          ./build/tests/timeline
+          xcrun --sdk macosx swiftc -parse-as-library -swift-version 5 Xiaobu/Timeline.swift Xiaobu/LocalStore.swift Tests/StoreCheck.swift -o build/tests/store
+          ./build/tests/store
+
+      - name: Build iOS Simulator Dual-Target (Xiaobu.app + XiaobuWidget.appex)
+        run: |
+          xcodebuild -project Xiaobu.xcodeproj -scheme Xiaobu -configuration Release \
+            -derivedDataPath build/SimDerived -destination 'generic/platform=iOS Simulator' \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO build
+          sim_app="build/SimDerived/Build/Products/Release-iphonesimulator/Xiaobu.app"
+          test -f "$sim_app/index.html"
+          test -f "$sim_app/PrivacyInfo.xcprivacy"
+          test -d "$sim_app/PlugIns/XiaobuWidget.appex"
+          mkdir -p dist
+          ditto -c -k --sequesterRsrc --keepParent "$sim_app" "dist/小步清透版-iOS-Simulator.app.zip"
+          ls -lh "dist/小步清透版-iOS-Simulator.app.zip"
+
+      - name: Build Unsigned Device arm64 .ipa (for AltStore / SideStore / Sideloadly / TrollStore)
+        run: |
+          xcodebuild -project Xiaobu.xcodeproj -scheme Xiaobu -configuration Release \
+            -derivedDataPath build/DevDerived -destination 'generic/platform=iOS' \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" build
+          dev_app="build/DevDerived/Build/Products/Release-iphoneos/Xiaobu.app"
+          test -f "$dev_app/index.html"
+          test -d "$dev_app/PlugIns/XiaobuWidget.appex"
+          file "$dev_app/Xiaobu"
+          file "$dev_app/PlugIns/XiaobuWidget.appex/XiaobuWidget"
+          rm -rf build/Payload
+          mkdir -p build/Payload
+          cp -R "$dev_app" build/Payload/Xiaobu.app
+          (cd build && zip -qry "../dist/小步清透版-iOS-Unsigned.ipa" Payload)
+          ls -lh "dist/小步清透版-iOS-Unsigned.ipa"
+
+      - name: Upload iOS Build Artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: xiaobu-clear-ios-2.0.0
+          path: |
+            dist/小步清透版-iOS-Simulator.app.zip
+            dist/小步清透版-iOS-Unsigned.ipa
+          retention-days: 30
